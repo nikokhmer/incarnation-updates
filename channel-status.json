@@ -2,6 +2,9 @@
   "schema": 1,
   "project": "Incarnation–Tiamat",
   "channel": "stable",
-  "status": "initializing",
-  "release_available": false
+  "status": "available",
+  "release_available": true,
+  "version": "1.7",
+  "sha256": "0dbba1fc39529fbb63daf91f70984769d13b5f110c2889b205447cf925ffa6fb",
+  "url": "https://raw.githubusercontent.com/nikokhmer/incarnation-updates/main/Incarnation_Local_1.7_Update.zip"
 }
